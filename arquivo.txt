@@ -1,1 +1,1 @@
-O versionamento é o registro de alterações em um projeto ao longo do tempo. Ele evita que arquivos sejam perdidos ou sobrescritos. O sistema mais utilizado atualmente é o Git, que substituiu práticas antigas como a cópia manual.
+O versionamento é o registro de alterações em um projeto ao longo do tempo. Ele evita que arquivos sejam perdidos ou sobrescritos. O sistema mais utilizado atualmente é o Git, que substituiu práticas antigas como a cópia manual de pasta.
